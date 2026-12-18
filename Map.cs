@@ -26,7 +26,7 @@ namespace PISProgram
             foreach (Step step in Steps)
             {
                 DateOnly deadline = step.CalculateDeadline(StartDate);
-                result.Add($"{step.Description} — срок до: {deadline:dd.MM.yyyy}");
+                result.Add($"{step.Description} - срок до: {deadline:dd.MM.yyyy}");
             }
             return result;
         }

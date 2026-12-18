@@ -63,12 +63,13 @@ namespace PISProgram
             string citizenship = TxtCitizenship.Text;
             bool vks = ChkVks.IsChecked == true;
             bool resettler = ChkResettler.IsChecked == true;
+            int _userCounter = 0;
+            string userId = $"User{_userCounter++}";
 
-            DateOnly entryDate = DateOnly.FromDateTime(DpEntryDate.SelectedDate ?? DateTime.Today);
+        DateOnly entryDate = DateOnly.FromDateTime(DpEntryDate.SelectedDate ?? DateTime.Today);
 
             // Создаем объект модели
-            // В качестве userId используем "User1" для теста
-            _currentProfile = new UserProfile("User1", fio, entryDate, citizenship, vks, resettler);
+            _currentProfile = new UserProfile(userId, fio, entryDate, citizenship, vks, resettler);
 
             // Передаем в Controller
             _controller.FillProfileFields(_currentProfile);
