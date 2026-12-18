@@ -66,7 +66,7 @@ namespace PISProgram
             int _userCounter = 0;
             string userId = $"User{_userCounter++}";
 
-        DateOnly entryDate = DateOnly.FromDateTime(DpEntryDate.SelectedDate ?? DateTime.Today);
+            DateOnly entryDate = DateOnly.FromDateTime(DpEntryDate.SelectedDate ?? DateTime.Today);
 
             // Создаем объект модели
             _currentProfile = new UserProfile(userId, fio, entryDate, citizenship, vks, resettler);
